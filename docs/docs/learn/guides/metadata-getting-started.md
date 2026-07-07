@@ -17,13 +17,11 @@ There are two ways to use it — both produce the same Psych-DS output. Pick whi
 If you collect data with [DataPipe](./datapipe.md), you may not need to run these tools at all — DataPipe can generate this same Psych-DS metadata automatically in your OSF project as sessions are uploaded.
 :::
 
-## What is Psych-DS?
+## What these tools do
 
-[Psych-DS](https://psychds-docs.readthedocs.io/en/latest/) is a community standard for organizing and documenting psychology datasets. A Psych-DS compliant dataset has a predictable folder structure and a machine-readable description file (`dataset_description.json`) that travels with the data, making it easier to share, archive, and reuse — by collaborators, reviewers, or your future self.
+[Psych-DS](https://psychds-docs.readthedocs.io/en/latest/) is a community standard built around a machine-readable `dataset_description.json` that travels with your data. The hardest part of meeting it is writing that file by hand — these tools automate it, reading your jsPsych data, looking up what each variable means from the plugin that produced it, and generating the description for you.
 
-The hardest part of meeting the standard is writing that description file by hand. This tool automates it: it reads your jsPsych data files, figures out what each variable means by looking up the plugin that produced it, and writes the `dataset_description.json` for you.
-
-For more background, see [What is Psych-DS?](./metadata-what-is-psych-ds.md).
+See [What is Psych-DS?](./metadata-what-is-psych-ds.md) for the full background on the standard.
 
 ## Two ways to use it
 

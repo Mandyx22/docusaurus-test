@@ -8,10 +8,6 @@ tags:
 
 # DataPipe FAQ
 
-## How do I use DataPipe?
-
-Follow our [getting started guide](./datapipe-getting-started.md). In short: create an OSF project, link your OSF account to DataPipe, set up an experiment, and add a few lines of code to your study to send data through DataPipe to the OSF. The easiest way to get started is to sign in to DataPipe with your OSF account, which automatically authorizes DataPipe to write data on your behalf.
-
 ## Will DataPipe host my experiment?
 
 No. You need a separate service to host your experiment online (e.g., GitHub Pages, Netlify, or university hosting). DataPipe only handles sending data to the OSF, so you do not need to configure any backend or server components yourself.
@@ -68,12 +64,6 @@ Invalid files are rejected and not sent to the OSF. Rejected data cannot be reco
 
 :::
 
-## How does base64 data collection work?
-
-Base64 data collection lets you send binary files — like audio recordings, video, or images — encoded as base64 strings. DataPipe decodes the string and stores the resulting file in your OSF project. Each request sends one file at a time.
-
-Validation is not currently supported for base64 data, so enabling this feature carries additional risk. We recommend keeping it active only while you are collecting data.
-
 ## Is there a limit on how much data I can send?
 
 Yes. DataPipe has a **32 MB limit** on the size of a single request. This limit is enforced by the server infrastructure and cannot be increased. Most experiment data is well under this limit — a typical jsPsych dataset is 50 KB to 5 MB.
@@ -83,14 +73,6 @@ If you are using version 0.6.0 or later of the [@jspsych-contrib/plugin-pipe](ht
 Compression is less effective for binary data sent via the base64 endpoint (e.g., video or audio recordings), because binary data does not compress as well as text. If you need to send individual files larger than about 25 MB through the base64 endpoint, they may still exceed the limit even after compression.
 
 If you are sending data without the plugin (e.g., using fetch directly), you can compress the request body yourself using the browser's [CompressionStream API](https://developer.mozilla.org/en-US/docs/Web/API/CompressionStream) and setting the `Content-Encoding: gzip` header. The server will decompress the body automatically.
-
-## How does condition assignment work?
-
-When enabled, DataPipe assigns condition numbers sequentially. It returns a number from 0 to n−1, where n is the number of conditions you configure. For example, with 3 conditions the sequence is 0, 1, 2, 0, 1, 2, and so on. If your design has multiple factors, set n to the total number of unique cells and map each number to the appropriate factor levels in your experiment code.
-
-## How does metadata production work?
-
-When enabled, DataPipe generates a `dataset_description.json` file in your OSF project that describes your dataset and its variables according to the Psych-DS specification, updated automatically as new sessions are uploaded. See the [DataPipe metadata page](./datapipe-metadata.md) for a full description of what is generated and why.
 
 ## What is one-click authentication?
 

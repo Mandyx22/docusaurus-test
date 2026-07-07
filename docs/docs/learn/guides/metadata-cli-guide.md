@@ -32,14 +32,9 @@ The first time you run this, `npx` will download the tool automatically. After t
 
 ## Accepted data formats
 
-The CLI reads jsPsych data in any of these shapes:
+The CLI reads jsPsych data as **CSV**, a **JSON array** (`[ {…}, {…} ]`), the **`{ "trials": [...] }` wrapper** some platforms (e.g. OSF) use, or **JSON-Lines (`.jsonl`)**. JSON and JSON-Lines are converted to CSV in the output `data/` folder so the validator can read them, and your originals are preserved untouched under `data/raw/`. Files of any other type are ignored.
 
-- **CSV** — one row per trial. Copied to the project as-is (under a Psych-DS compliant name). Unnamed row-index columns (the blank first column R and some exporters add) are dropped.
-- **JSON array** — the standard jsPsych export: `[ {…}, {…} ]`. Converted to CSV for the project.
-- **`{ "trials": [...] }` wrapper** — some platforms (e.g. OSF) wrap the trial array in an object with a single `trials` key. The CLI unwraps it automatically.
-- **JSON-Lines (`.jsonl`)** — one JSON value per line, as JATOS and several labs export it (often one participant's trial array per line). The CLI flattens every line into a single observation stream.
-
-JSON and JSON-Lines files are converted to CSV in the output (`data/` folder) so the Psych-DS validator can read them; your originals are preserved untouched under `data/raw/`. Files of any other type are ignored.
+See the [CLI reference](./metadata-cli-reference.md#accepted-formats) for the exact per-format behaviour.
 
 ## Interactive walkthrough
 
@@ -107,14 +102,7 @@ Scanning 2 data file(s) for identifier columns…
   Keep the whole old filename as the value
 ```
 
-Each strategy shows a live preview of what it would produce, so you can judge the choice on your real filenames:
-
-| Strategy | What it does |
-|---|---|
-| **Use the value found inside each file** | Reads an ID column from the data (one unique value per file) and uses it as the value. Offered only when such a column exists in every file. The most reliable option — and the recommended one when available. |
-| **Keep only the part that differs** | Strips the shared prefix/suffix across the filenames and keeps the varying middle as the value (you'll pick the keyword next). Offered only when the names share a common pattern. |
-| **Give the files fresh numbered names** | Replaces messy names with a clean sequence (`subject-001`, `subject-002`, …). You type the first name; the rest continue the numbering. |
-| **Keep the whole old filename as the value** | The fallback, always available: squashes the entire old name into one value under a keyword you pick. Nothing is lost, but the names get verbose. |
+Each strategy shows a live preview of what it would produce, so you can judge the choice on your real filenames. The recommended option, when available, is **using the value found inside each file** — it reads an ID column from the data itself, so it works even when the old filenames are meaningless. For what each strategy does and when it's offered, see [Data file naming](./metadata-cli-reference.md#data-file-naming) in the CLI reference.
 
 After picking a strategy you'll see the full set of proposed renames and choose what to do next:
 

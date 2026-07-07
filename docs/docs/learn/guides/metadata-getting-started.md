@@ -35,7 +35,7 @@ A wizard that runs entirely in your browser. Upload your data, fill in a few fie
 
 A terminal tool that reads a folder of data files and writes a Psych-DS project next to them. Best when your data already lives on your machine, or when you want to script metadata generation as part of a pipeline.
 
-→ **[CLI guide](./metadata-cli-guide.md)** for a step-by-step walkthrough, and the **[CLI reference](./metadata-cli-reference.md)** for flags, exit codes, and non-interactive use.
+→ **[Using the CLI](./metadata-cli-guide.md)** for a step-by-step walkthrough, and the **[CLI reference](./metadata-cli-reference.md)** for flags, exit codes, and non-interactive use.
 
 ### Which should I pick?
 

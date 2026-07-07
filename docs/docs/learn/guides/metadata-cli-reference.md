@@ -9,7 +9,7 @@ tags:
 
 # Metadata CLI reference
 
-This page documents all flags, exit codes, filename rules, and output behaviour for the jsPsych Metadata CLI. For a step-by-step walkthrough of a typical first run, see the [CLI guide](./metadata-cli-guide.md).
+This page documents all flags, exit codes, filename rules, and output behaviour for the jsPsych Metadata CLI. For a step-by-step walkthrough of a typical first run, see [Using the CLI](./metadata-cli-guide.md).
 
 ## Running the tool
 

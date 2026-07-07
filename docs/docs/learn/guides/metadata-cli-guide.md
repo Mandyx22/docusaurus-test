@@ -1,5 +1,5 @@
 ---
-title: Metadata CLI guide
+title: Using the metadata CLI
 description: Turn raw jsPsych experiment data into a Psych-DS compliant dataset with the jsPsych Metadata CLI.
 tags:
 - Data
@@ -7,7 +7,7 @@ tags:
 - Tool
 ---
 
-# CLI guide: organizing jsPsych data with the Metadata CLI
+# Using the metadata CLI
 
 This guide walks you through using the jsPsych Metadata CLI to turn your raw experiment data into a [Psych-DS](https://psychds-docs.readthedocs.io/en/latest/) compliant dataset. By the end, you'll have a structured project folder with a `dataset_description.json` file that describes your experiment and its variables.
 

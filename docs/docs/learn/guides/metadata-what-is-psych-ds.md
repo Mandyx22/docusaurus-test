@@ -80,13 +80,3 @@ In every case the variable descriptions come from the **same jsPsych plugin modu
 ## FAIR data principles
 
 Psych-DS is designed to help datasets meet the [FAIR principles](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792175/) — a widely adopted framework for scientific data that stands for **Findable, Accessible, Interoperable, and Reusable**. A dataset that follows Psych-DS conventions is easier to find (it has a structured description), easier to use by others (the format is predictable), and easier to integrate into meta-analyses and automated pipelines.
-
-## Further reading
-
-The official Psych-DS documentation covers the full specification in detail:
-
-- [Getting Started Guide](https://psychds-docs.readthedocs.io/en/latest/guides/1_getting_started/) — a walkthrough of the standard for researchers organizing data manually
-- [Rules and Conventions](https://psychds-docs.readthedocs.io/en/latest/reference/rules_and_conventions/) — complete specification of the naming rules and required fields
-- [Web Validator](https://psych-ds.github.io/validator/) — check any local dataset against the standard in your browser, with no data uploaded
-
-The jsPsych Metadata CLI automates the steps described in that getting started guide for jsPsych experiment data. See [Getting started](./metadata-getting-started.md) to try it.

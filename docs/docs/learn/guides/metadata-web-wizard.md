@@ -103,5 +103,5 @@ The **`{}` Preview** pill button (visible on all steps except Review) opens a li
 ## Next steps
 
 - **Unzip and share** your downloaded project — it's a self-contained, Psych-DS compliant dataset.
-- Need to script metadata generation, or already have your data in a local folder? See the [CLI guide](./metadata-cli-guide.md).
+- Need to script metadata generation, or already have your data in a local folder? See [Using the CLI](./metadata-cli-guide.md).
 - Want to customize variable descriptions or authors from a file? See [Metadata options](./metadata-options.md).

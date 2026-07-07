@@ -72,6 +72,19 @@ const sidebars: SidebarsConfig = {
             {type: 'doc', id: 'learn/guides/storing-data', label: 'Storing and exporting data'},
             {type: 'doc', id: 'learn/guides/eye-tracking', label: 'Eye tracking'},
             {type: 'doc', id: 'learn/guides/record-browser-interactions', label: 'Recording browser interactions'},
+            {
+              type: 'category',
+              label: 'Psych-DS metadata',
+              items: [
+                {type: 'doc', id: 'learn/guides/metadata-what-is-psych-ds', label: 'What is Psych-DS?'},
+                {type: 'doc', id: 'learn/guides/metadata-getting-started', label: 'Getting started'},
+                {type: 'doc', id: 'learn/guides/metadata-web-wizard', label: 'Using the web wizard'},
+                {type: 'doc', id: 'learn/guides/metadata-cli-guide', label: 'CLI guide'},
+                {type: 'doc', id: 'learn/guides/metadata-cli-reference', label: 'CLI reference'},
+                {type: 'doc', id: 'learn/guides/metadata-options', label: 'Metadata options file'},
+              ],
+            },
+            {type: 'doc', id: 'learn/guides/datapipe', label: 'DataPipe'},
           ],
         },
         {

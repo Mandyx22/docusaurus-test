@@ -84,7 +84,17 @@ const sidebars: SidebarsConfig = {
                 {type: 'doc', id: 'learn/guides/metadata-options', label: 'Metadata options file'},
               ],
             },
-            {type: 'doc', id: 'learn/guides/datapipe', label: 'DataPipe'},
+            {
+              type: 'category',
+              label: 'DataPipe',
+              items: [
+                {type: 'doc', id: 'learn/guides/datapipe', label: 'What is DataPipe?'},
+                {type: 'doc', id: 'learn/guides/datapipe-getting-started', label: 'Getting started'},
+                {type: 'doc', id: 'learn/guides/datapipe-api-reference', label: 'API reference'},
+                {type: 'doc', id: 'learn/guides/datapipe-metadata', label: 'Psych-DS metadata'},
+                {type: 'doc', id: 'learn/guides/datapipe-faq', label: 'FAQ'},
+              ],
+            },
           ],
         },
         {

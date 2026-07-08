@@ -72,17 +72,7 @@ const sidebars: SidebarsConfig = {
             {type: 'doc', id: 'learn/guides/storing-data', label: 'Storing and exporting data'},
             {type: 'doc', id: 'learn/guides/eye-tracking', label: 'Eye tracking'},
             {type: 'doc', id: 'learn/guides/record-browser-interactions', label: 'Recording browser interactions'},
-            {
-              type: 'category',
-              label: 'DataPipe',
-              items: [
-                {type: 'doc', id: 'learn/guides/datapipe', label: 'What is DataPipe?'},
-                {type: 'doc', id: 'learn/guides/datapipe-getting-started', label: 'Getting started'},
-                {type: 'doc', id: 'learn/guides/datapipe-api-reference', label: 'API reference'},
-                {type: 'doc', id: 'learn/guides/datapipe-metadata', label: 'Metadata with DataPipe'},
-                {type: 'doc', id: 'learn/guides/datapipe-faq', label: 'FAQ'},
-              ],
-            },
+            {type: 'doc', id: 'learn/guides/datapipe', label: 'DataPipe'},
             {
               type: 'category',
               label: 'Psych-DS metadata',

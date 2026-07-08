@@ -1443,3 +1443,7 @@ This code is available in the `/examples` folder in the jsPsych release download
   </script>
 </html>
 ```
+
+## Next steps
+
+This experiment collects data in the browser but doesn't save it anywhere yet. When you're ready to keep participants' responses, see [Storing and exporting data](../guides/storing-data.md) — it covers writing data to a file or database, or sending it to a hosted service like [DataPipe](../guides/datapipe.md) with no server of your own. To review how the collected data is structured and how to filter or aggregate it, see [The data object](../concepts/data.md).

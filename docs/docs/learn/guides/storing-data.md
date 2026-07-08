@@ -8,7 +8,7 @@ tags:
 
 # Storing and exporting data
 
-While an experiment runs, jsPsych collects data [in memory](../concepts/data.md). That data disappears as soon as the browser window closes, so saving it permanently is a crucial part of any experiment. Because there are dozens of ways to store data permanently, jsPsych does not lock you into one solution. This page describes two common approaches: writing each participant's data to a file, and writing it to a database.
+While an experiment runs, jsPsych collects data [in memory](../concepts/data.md). That data disappears as soon as the browser window closes, so saving it permanently is a crucial part of any experiment. Because there are dozens of ways to store data permanently, jsPsych does not lock you into one solution. This page describes two common approaches: writing each participant's data to a file, and writing it to a database. If you'd rather not run a server at all, a hosted service like [DataPipe](./datapipe.md) can receive your data and save it to the [Open Science Framework](https://osf.io/).
 
 For more on how the in-memory data is structured and how to filter or aggregate it before saving, see [The data object](../concepts/data.md).
 
@@ -169,3 +169,7 @@ var trial = {
   }
 }
 ```
+
+## Sending data to a hosted service
+
+If you don't want to run and maintain a server of your own, you can send data to a hosted service instead. [DataPipe](./datapipe.md) is a free, jsPsych-maintained service that receives data from the participant's browser and saves it to your project on the [Open Science Framework](https://osf.io/). You add a single trial at the end of your experiment — no PHP, database, or server administration required. DataPipe can also generate [Psych-DS metadata](./metadata-what-is-psych-ds.md) for your dataset automatically. See the [DataPipe guide](./datapipe.md) to get started.

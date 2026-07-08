@@ -12,7 +12,7 @@ tags:
 
 :::tip Full documentation
 
-This page covers the essentials so DataPipe sits alongside the [Psych-DS metadata](./metadata-what-is-psych-ds.md) tools here. The complete, always-current DataPipe documentation — including the full API and FAQ — lives at **[pipe.jspsych.org](https://pipe.jspsych.org)**.
+This page covers the essentials of using DataPipe with jsPsych. To use DataPipe itself, or to read the complete, always-current documentation — including the full API and FAQ — go to **[pipe.jspsych.org](https://pipe.jspsych.org)**.
 
 :::
 
@@ -89,7 +89,7 @@ All endpoints accept JSON request bodies with `Content-Type: application/json`, 
 - **Save base64 data** — `POST https://pipe.jspsych.org/api/base64/`. Same fields, with `data` as a base64-encoded string; DataPipe decodes it and stores the binary file (audio, video, images).
 - **Get condition assignment** — `POST https://pipe.jspsych.org/api/condition/`. Send `experimentID`; returns the next condition number, cycling `0 … n−1` for balanced assignment.
 
-A successful request returns `{ "message": "Success" }` (the condition endpoint also returns a `condition`). On failure the response has an `error` code and a `message` — common ones include `MISSING_PARAMETER`, `EXPERIMENT_NOT_FOUND`, `DATA_COLLECTION_NOT_ACTIVE`, `SESSION_LIMIT_REACHED`, `INVALID_DATA`, and `OSF_FILE_EXISTS`. See the [full API reference](https://pipe.jspsych.org) for every field and error code.
+A successful request returns `{ "message": "Success" }` (the condition endpoint also returns a `condition`). On failure the response has an `error` code and a `message` — common ones include `MISSING_PARAMETER`, `EXPERIMENT_NOT_FOUND`, `DATA_COLLECTION_NOT_ACTIVE`, `SESSION_LIMIT_REACHED`, `INVALID_DATA`, and `OSF_FILE_EXISTS`. See the [full API reference](https://pipe.jspsych.org/api-docs) for every field and error code.
 
 ## Metadata with DataPipe
 

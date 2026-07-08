@@ -71,7 +71,7 @@ Metadata generation isn't a separate tool you have to bolt on afterward — it d
 
 - **In the browser, alongside your experiment.** The `@jspsych/metadata` library runs client-side, so an experiment can generate or update its own `dataset_description.json` at the moment data is collected, using the plugins it already loaded.
 - **In Node or a build step.** The same library runs server-side to process data you've already collected, in batch.
-- **From the command line.** The Metadata CLI wraps that library for researchers who just want to point at a folder of files.
+- **From the command line.** The Metadata CLI wraps that library for researchers who just want to point at a folder of files. See [Using the CLI](./metadata-cli-guide.md).
 - **Via the web wizard.** A point-and-click interface that runs the same process in your browser. See [Using the web wizard](./metadata-web-wizard.md).
 - **Automatically, via DataPipe.** If you collect data with [DataPipe](./datapipe.md), it can generate this metadata for you on OSF as each session is uploaded, using the same `@jspsych/metadata` library.
 

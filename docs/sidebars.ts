@@ -74,6 +74,17 @@ const sidebars: SidebarsConfig = {
             {type: 'doc', id: 'learn/guides/record-browser-interactions', label: 'Recording browser interactions'},
             {
               type: 'category',
+              label: 'DataPipe',
+              items: [
+                {type: 'doc', id: 'learn/guides/datapipe', label: 'What is DataPipe?'},
+                {type: 'doc', id: 'learn/guides/datapipe-getting-started', label: 'Getting started'},
+                {type: 'doc', id: 'learn/guides/datapipe-api-reference', label: 'API reference'},
+                {type: 'doc', id: 'learn/guides/datapipe-metadata', label: 'Metadata with DataPipe'},
+                {type: 'doc', id: 'learn/guides/datapipe-faq', label: 'FAQ'},
+              ],
+            },
+            {
+              type: 'category',
               label: 'Psych-DS metadata',
               items: [
                 {type: 'doc', id: 'learn/guides/metadata-what-is-psych-ds', label: 'What is Psych-DS?'},
@@ -82,17 +93,6 @@ const sidebars: SidebarsConfig = {
                 {type: 'doc', id: 'learn/guides/metadata-cli-guide', label: 'Using the CLI'},
                 {type: 'doc', id: 'learn/guides/metadata-cli-reference', label: 'CLI reference'},
                 {type: 'doc', id: 'learn/guides/metadata-options', label: 'Metadata options file'},
-              ],
-            },
-            {
-              type: 'category',
-              label: 'DataPipe',
-              items: [
-                {type: 'doc', id: 'learn/guides/datapipe', label: 'What is DataPipe?'},
-                {type: 'doc', id: 'learn/guides/datapipe-getting-started', label: 'Getting started'},
-                {type: 'doc', id: 'learn/guides/datapipe-api-reference', label: 'API reference'},
-                {type: 'doc', id: 'learn/guides/datapipe-metadata', label: 'Psych-DS metadata'},
-                {type: 'doc', id: 'learn/guides/datapipe-faq', label: 'FAQ'},
               ],
             },
           ],

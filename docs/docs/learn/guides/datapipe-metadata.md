@@ -1,12 +1,12 @@
 ---
-title: DataPipe and Psych-DS metadata
+title: Metadata with DataPipe
 description: How DataPipe automatically generates Psych-DS metadata for your dataset on OSF.
 tags:
 - Data
 - Metadata
 ---
 
-# DataPipe and Psych-DS metadata
+# Metadata with DataPipe
 
 DataPipe can automatically generate machine-readable metadata that describes your dataset according to the [Psych-DS specification](https://psychds-docs.readthedocs.io/en/latest/). Psych-DS is a community standard for organizing and documenting behavioral datasets so they are easier to understand, share, and reuse. For background on the standard, see [What is Psych-DS?](./metadata-what-is-psych-ds.md)
 

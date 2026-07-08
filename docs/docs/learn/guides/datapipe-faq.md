@@ -1,5 +1,5 @@
 ---
-title: DataPipe — FAQ
+title: DataPipe FAQ
 description: Common questions about DataPipe — cost, data storage, upload failures, validation, limits, and citation.
 tags:
 - Data

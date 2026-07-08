@@ -1,5 +1,5 @@
 ---
-title: DataPipe — Getting started
+title: Getting started with DataPipe
 description: Set up DataPipe to send jsPsych experiment data directly to an OSF project.
 tags:
 - Data

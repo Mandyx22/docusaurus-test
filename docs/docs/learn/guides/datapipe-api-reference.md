@@ -1,5 +1,5 @@
 ---
-title: DataPipe — API reference
+title: DataPipe API reference
 description: DataPipe REST endpoints for saving text and base64 data and assigning conditions, with error codes.
 tags:
 - Data

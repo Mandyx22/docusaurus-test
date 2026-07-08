@@ -1,5 +1,5 @@
 ---
-title: DataPipe — Psych-DS metadata
+title: DataPipe and Psych-DS metadata
 description: How DataPipe automatically generates Psych-DS metadata for your dataset on OSF.
 tags:
 - Data
